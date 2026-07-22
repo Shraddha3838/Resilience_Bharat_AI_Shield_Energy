@@ -1,0 +1,1 @@
+"""EVIntel AI - Enterprise AI Platform for Industrial EV Supply Chain & Asset Intelligence."""
